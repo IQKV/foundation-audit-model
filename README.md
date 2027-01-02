@@ -1,6 +1,6 @@
 # Foundation Audit Model 📋
 
-Shared domain model for the IQKV platform's audit logging system. Provides neutral, implementation-independent data structures, events, and enums used for consistent activity tracking across all microservices.
+Shared domain model for the iQ Key Value platform's audit logging system. Provides neutral, implementation-independent data structures, events, and enums used for consistent activity tracking across all microservices.
 
 ## About
 

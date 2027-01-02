@@ -1,5 +1,5 @@
 /**
- * Shared domain model for audit logging across the IQKV platform.
+ * Shared domain model for audit logging across the iQ Key Value platform.
  *
  * <p>This module contains neutral, implementation-independent data structures,
  * events, records, and enums used for consistent activity tracking.
